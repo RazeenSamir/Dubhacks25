@@ -1,17 +1,21 @@
+import Constants from "expo-constants";
 import { initializeApp } from 'firebase/app';
 import { getAuth } from 'firebase/auth';
 import { getFirestore } from 'firebase/firestore';
 
+
 const firebaseConfig = {
-  apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY,
-  authDomain: process.env.EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN,
-  projectId: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID,
-  storageBucket: process.env.EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET,
-  messagingSenderId: process.env.EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
-  appId: process.env.EXPO_PUBLIC_FIREBASE_APP_ID,
+  apiKey: "AIzaSyD1Tj4UGIlIepazl-D4K9NVTpxYuQ5VLus",
+  authDomain: "husky-superfan.firebaseapp.com",
+  projectId: "husky-superfan",
+  storageBucket: "husky-superfan.firebasestorage.app",
+  messagingSenderId: "762511967763",
+  appId: "1:762511967763:web:474d467ab364fd141021e6",
 };
 
 // Initialize Firebase
+
+
 const app = initializeApp(firebaseConfig);
 
 // Initialize Firebase Authentication and get a reference to the service

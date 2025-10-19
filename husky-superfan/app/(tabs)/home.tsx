@@ -1,5 +1,6 @@
 import React from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
+import { router } from 'expo-router';
 
 export default function HomeScreen() {
   return (
@@ -9,6 +10,13 @@ export default function HomeScreen() {
       <Text style={styles.description}>
         This is the home screen where you'll see your dashboard, upcoming events, and personalized content.
       </Text>
+      
+      <TouchableOpacity 
+        style={styles.debugButton} 
+        onPress={() => router.push('/debug-env')}
+      >
+        <Text style={styles.debugButtonText}>Debug Environment Variables</Text>
+      </TouchableOpacity>
     </View>
   );
 }
@@ -35,5 +43,17 @@ const styles = StyleSheet.create({
     color: '#666',
     textAlign: 'center',
     lineHeight: 24,
+    marginBottom: 30,
+  },
+  debugButton: {
+    backgroundColor: '#FF6B6B',
+    paddingHorizontal: 20,
+    paddingVertical: 12,
+    borderRadius: 8,
+  },
+  debugButtonText: {
+    color: 'white',
+    fontSize: 14,
+    fontWeight: 'bold',
   },
 });
