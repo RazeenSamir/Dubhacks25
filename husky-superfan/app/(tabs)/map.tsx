@@ -21,26 +21,26 @@ const HTML = `
   .custom-popup {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   }
-  .custom-popup h3 {
-    margin: 0 0 8px 0;
-    color: #4A90E2;
-    font-size: 16px;
-  }
+         .custom-popup h3 {
+           margin: 0 0 8px 0;
+           color: #4B2E83;
+           font-size: 16px;
+         }
   .custom-popup p {
     margin: 4px 0;
     font-size: 14px;
     color: #666;
   }
-  .price-badge {
-    background: #4A90E2;
-    color: white;
-    padding: 4px 8px;
-    border-radius: 12px;
-    font-size: 12px;
-    font-weight: bold;
-    display: inline-block;
-    margin-top: 8px;
-  }
+         .price-badge {
+           background: #4B2E83;
+           color: white;
+           padding: 4px 8px;
+           border-radius: 12px;
+           font-size: 12px;
+           font-weight: bold;
+           display: inline-block;
+           margin-top: 8px;
+         }
 </style>
 </head>
 <body>

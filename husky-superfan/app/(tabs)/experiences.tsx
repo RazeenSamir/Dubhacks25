@@ -222,7 +222,7 @@ const styles = StyleSheet.create({
     paddingBottom: 120,
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#f5f5f5",
+    backgroundColor: "#F3F4F6",
   },
   card: {
     position: "absolute",
@@ -250,7 +250,7 @@ const styles = StyleSheet.create({
   banner: {
     height: 200,
     borderRadius: 16,
-    backgroundColor: "#4A90E2",
+    backgroundColor: "#4B2E83",
     alignItems: "center",
     justifyContent: "center",
     marginBottom: 8,
@@ -263,11 +263,11 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 20,
     fontWeight: "800",
-    color: "#333",
+    color: "#1E1E1E",
   },
   subtitle: {
     fontSize: 16,
-    color: "#4A90E2",
+    color: "#4B2E83",
     fontWeight: "600",
   },
   description: {
@@ -283,7 +283,7 @@ const styles = StyleSheet.create({
   },
   participants: {
     fontSize: 12,
-    color: "#4A90E2",
+    color: "#4B2E83",
     fontWeight: "600",
     marginTop: 4,
   },
@@ -317,7 +317,7 @@ const styles = StyleSheet.create({
   },
   primaryBtn: {
     flex: 1,
-    backgroundColor: "#4A90E2",
+    backgroundColor: "#4B2E83",
     paddingVertical: 12,
     borderRadius: 12,
     alignItems: "center",
@@ -331,8 +331,8 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: "#ddd",
-    backgroundColor: "#fff",
+    borderColor: "#B7A57A",
+    backgroundColor: "#B7A57A",
   },
   // Empty state styles removed since we loop automatically
 });

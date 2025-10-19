@@ -153,17 +153,17 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     padding: 20,
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#F3F4F6',
   },
   title: {
     fontSize: 32,
     fontWeight: 'bold',
     marginBottom: 8,
-    color: '#4A90E2',
+    color: '#4B2E83',
   },
   subtitle: {
     fontSize: 16,
-    color: '#666',
+    color: '#1E1E1E',
     textAlign: 'center',
     marginBottom: 40,
   },
@@ -177,8 +177,9 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     marginBottom: 15,
     borderWidth: 1,
-    borderColor: '#ddd',
+    borderColor: '#B7A57A',
     fontSize: 16,
+    color: '#1E1E1E',
   },
   button: {
     padding: 15,
@@ -187,15 +188,15 @@ const styles = StyleSheet.create({
     marginBottom: 15,
   },
   loginButton: {
-    backgroundColor: '#4A90E2',
+    backgroundColor: '#4B2E83',
   },
   signupButton: {
-    backgroundColor: '#2ECC71',
+    backgroundColor: '#B7A57A',
   },
   guestButton: {
     backgroundColor: 'transparent',
     borderWidth: 2,
-    borderColor: '#4A90E2',
+    borderColor: '#4B2E83',
   },
   buttonText: {
     color: 'white',
@@ -203,7 +204,7 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
   },
   guestButtonText: {
-    color: '#4A90E2',
+    color: '#4B2E83',
     fontSize: 16,
     fontWeight: 'bold',
   },

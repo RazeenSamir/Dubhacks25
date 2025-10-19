@@ -229,10 +229,10 @@ export default function ProfileScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#F3F4F6',
   },
   header: {
-    backgroundColor: '#4A90E2',
+    backgroundColor: '#4B2E83',
     padding: 30,
     paddingTop: 50,
     alignItems: 'center',
@@ -294,7 +294,7 @@ const styles = StyleSheet.create({
   statNumber: {
     fontSize: 24,
     fontWeight: 'bold',
-    color: '#4A90E2',
+    color: '#4B2E83',
     marginBottom: 4,
   },
   statLabel: {
@@ -308,7 +308,7 @@ const styles = StyleSheet.create({
   sectionTitle: {
     fontSize: 20,
     fontWeight: 'bold',
-    color: '#333',
+    color: '#1E1E1E',
     marginBottom: 15,
   },
   badgesGrid: {
@@ -373,7 +373,7 @@ const styles = StyleSheet.create({
   achievementTitle: {
     fontSize: 16,
     fontWeight: 'bold',
-    color: '#333',
+    color: '#1E1E1E',
     marginBottom: 4,
   },
   achievementDescription: {
@@ -389,7 +389,7 @@ const styles = StyleSheet.create({
   },
   progressFill: {
     height: '100%',
-    backgroundColor: '#4A90E2',
+    backgroundColor: '#4B2E83',
     borderRadius: 3,
   },
   progressText: {
@@ -397,7 +397,7 @@ const styles = StyleSheet.create({
     color: '#666',
   },
   signOutButton: {
-    backgroundColor: '#E74C3C',
+    backgroundColor: '#4B2E83',
     margin: 20,
     paddingVertical: 15,
     borderRadius: 12,

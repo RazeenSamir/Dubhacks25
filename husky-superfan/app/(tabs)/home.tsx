@@ -292,13 +292,13 @@ export default function HomeScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#F3F4F6',
   },
   loadingContainer: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#F3F4F6',
   },
   loadingText: {
     marginTop: 10,
@@ -306,7 +306,7 @@ const styles = StyleSheet.create({
     color: '#666',
   },
   header: {
-    backgroundColor: '#4A90E2',
+    backgroundColor: '#4B2E83',
     padding: 20,
     paddingTop: 50,
   },
@@ -326,7 +326,7 @@ const styles = StyleSheet.create({
   sectionTitle: {
     fontSize: 20,
     fontWeight: 'bold',
-    color: '#333',
+    color: '#1E1E1E',
     marginBottom: 15,
   },
   experiencesHeader: {
@@ -337,7 +337,7 @@ const styles = StyleSheet.create({
   },
   seeAllText: {
     fontSize: 16,
-    color: '#4A90E2',
+    color: '#4B2E83',
     fontWeight: '600',
   },
   tailgateCard: {
@@ -360,14 +360,14 @@ const styles = StyleSheet.create({
   tailgateName: {
     fontSize: 16,
     fontWeight: 'bold',
-    color: '#333',
+    color: '#1E1E1E',
     flex: 1,
     marginRight: 10,
   },
   tailgatePrice: {
     fontSize: 14,
     fontWeight: 'bold',
-    color: '#4A90E2',
+    color: '#4B2E83',
   },
   tailgateDescription: {
     fontSize: 14,
@@ -389,7 +389,7 @@ const styles = StyleSheet.create({
   },
   infoValue: {
     fontSize: 14,
-    color: '#333',
+    color: '#1E1E1E',
     flex: 1,
   },
   tailgateFooter: {
@@ -406,7 +406,7 @@ const styles = StyleSheet.create({
   },
   tapHint: {
     fontSize: 12,
-    color: '#4A90E2',
+    color: '#4B2E83',
     fontStyle: 'italic',
   },
   experienceCard: {
@@ -429,14 +429,14 @@ const styles = StyleSheet.create({
   experienceName: {
     fontSize: 16,
     fontWeight: 'bold',
-    color: '#333',
+    color: '#1E1E1E',
     flex: 1,
     marginRight: 10,
   },
   experienceCategory: {
     fontSize: 12,
-    color: '#4A90E2',
-    backgroundColor: '#E6F4FE',
+    color: '#4B2E83',
+    backgroundColor: '#B7A57A',
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: 12,
@@ -460,6 +460,6 @@ const styles = StyleSheet.create({
   experiencePrice: {
     fontSize: 14,
     fontWeight: 'bold',
-    color: '#4A90E2',
+    color: '#4B2E83',
   },
 });
